@@ -7,9 +7,9 @@
 - [x] Define shared constants and types in `shared/game/`
 
 ## 2. World & Biome Simulation
-- [ ] Implement Simplex/FBM noise-based terrain generation
-- [ ] Define biome classification logic (Tundra, Savannah, Rainforest, Desert)
-- [ ] Build chunk-based procedural loading and mesh baker
+- [x] Implement Simplex/FBM noise-based terrain generation
+- [x] Define biome classification logic (maps to the eight Aurastria macro-regions; see biomes.ts)
+- [x] Build chunk-based procedural loading (ChunkStore LRU; Babylon mesh baker still open)
 - [ ] Implement `GridMap` building system for tribal structures
 
 ## 3. Entity & Mechanics Layer
